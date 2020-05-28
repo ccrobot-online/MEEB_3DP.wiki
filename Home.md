@@ -1,7 +1,5 @@
 Welcome to the MEEB_3DP wiki!
 
-1. xxx
-2. xxx
-3. xxx
+1. [[build_marlin_for_meeb_3dp_windows]]
 
 
