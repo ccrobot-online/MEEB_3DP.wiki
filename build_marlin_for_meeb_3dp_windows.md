@@ -28,8 +28,8 @@ Than make a new folder called My_marlin, and unzip the zip file to My_marlin fol
 ## Copy the config template files for your meeb_3dp board
 
 All template files are in the Marlin_v2 folder of this repository, use ender3 printer as a example, copy 4 files:
-- Marlin_v2\_Statusscreen.h to My_marlin\Marlin
-- Marlin_v2\_Bootscreen.h to My_marlin\Marlin
+- Marlin_v2\\_Statusscreen.h to My_marlin\Marlin
+- Marlin_v2\\_Bootscreen.h to My_marlin\Marlin
 - Marlin_v2\ender3\Configuration.h to My_marlin\Marlin
 - Marlin_v2\ender3\Configuration_adv.h to My_marlin\Marlin
 
