@@ -5,7 +5,7 @@ https://code.visualstudio.com/download
 select the Windows version, download and install it.
 
 ## setup PlatformIO IDE for VSCode
-[](platformio-ide-vscode-pkg-installer.png)
+![platformio-ide-vscode-pkg-installer](https://user-images.githubusercontent.com/4132539/83121077-70a4a180-a104-11ea-9180-2873bf342c37.png)
 - Open VSCode Extension Manager
 - Search for official PlatformIO IDE extension
 - Install PlatformIO IDE.
