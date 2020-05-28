@@ -23,7 +23,7 @@ Find and click [Clone or download] button, than click [Download ZIP] button.
 Or download directly from:
 https://github.com/MarlinFirmware/Marlin/archive/2.0.x.zip
 
-Than make a new folder called My_marlin, and unzip the zip file to My_marlin folder.
+Than make a new folder called My_marlin, and unzip the zip file to **My_marlin** folder.
 
 ## Copy the config template files for your meeb_3dp board
 
@@ -39,6 +39,6 @@ Configuration.h and Configuration_adv.h can be modified.
 ## Compile and upload
 Connect your meeb_3dp board with USB cable. Make sure the maple driver is setuped and worked too. 
 
-Open vscode ide, than open the My_marlin folder from the ide, click the platformio icon from the left, select the env:STM32F103RC_cc_meeb_3dp from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. that's all.
+Open vscode ide, than open the My_marlin folder from the ide, click the platformio icon from the left, select the **env:STM32F103RC_cc_meeb_3dp** from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. that's all.
 
 
