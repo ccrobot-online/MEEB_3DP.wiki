@@ -1,16 +1,17 @@
 # A simple instructions
-## setup VSCode
+
+## Setup VSCode
 Open the official Microsoft's Visual Studio Code download page here:
 https://code.visualstudio.com/download
 select the Windows version, download and install it.
 
-## setup PlatformIO IDE for VSCode
+## Setup PlatformIO IDE for VSCode
 ![platformio-ide-vscode-pkg-installer](https://user-images.githubusercontent.com/4132539/83121077-70a4a180-a104-11ea-9180-2873bf342c37.png)
 - Open VSCode Extension Manager
 - Search for official PlatformIO IDE extension
 - Install PlatformIO IDE.
 
-## download the newest marlin code
+## Download the newest marlin code
 Open the official Marlin firmware page here:
 https://github.com/MarlinFirmware/Marlin
 Find and click [Clone or download] button, than click [Download ZIP] button. 
@@ -18,7 +19,7 @@ Or download directly from:
 https://github.com/MarlinFirmware/Marlin/archive/2.0.x.zip
 Than make a new folder called My_marlin, and unzip the zip file to My_marlin folder.
 
-## copy the config template files for your meeb_3dp board
+## Copy the config template files for your meeb_3dp board
 All template files are in the Marlin_v2 folder of this repository, use ender3 printer as a example, copy 4 files:
 - Marlin_v2\_Statusscreen.h to My_marlin\Marlin
 - Marlin_v2\_Bootscreen.h to My_marlin\Marlin
@@ -29,6 +30,6 @@ All template files are in the Marlin_v2 folder of this repository, use ender3 pr
 Configuration.h and Configuration_adv.h can be modified.
 
 ## Compile and upload
-Connect your meeb_3dp board with USB typec - USB A cable.
-Open vscode ide, than open the My_marlin folder from the ide, click the platformio icon from the left, select the env:STM32F103RC_cc_meeb_3dp from the list, and click the Build icon. Wait for the build process to complete, and than click the upl
+Connect your meeb_3dp board with USB cable. Make sure the maple driver is setuped and worked too. Open vscode ide, than open the My_marlin folder from the ide, click the platformio icon from the left, select the env:STM32F103RC_cc_meeb_3dp from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. that's all.
+
 
