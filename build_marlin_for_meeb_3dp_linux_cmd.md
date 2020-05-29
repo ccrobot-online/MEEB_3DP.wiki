@@ -10,7 +10,7 @@ Use ubutnut 16.04 system as a example
     
 ## Clone the Marlin
 
-    git clone git clone --recursive https://github.com/MarlinFirmware/Marlin.git -b bugfix-2.0.x my_marlin
+    git clone git clone --recursive https://github.com/MarlinFirmware/Marlin.git -b bugfix-2.0.x My_marlin
     
 ## Install the Platformio
 
@@ -19,7 +19,7 @@ Use ubutnut 16.04 system as a example
     
 ## Setup the udev
 
-    copy the .\my_marlin\buildroot\etc\udev\rules.d\99-platformio-udev.rules to \etc\udev\rules.d\
+    copy the .\My_marlin\buildroot\etc\udev\rules.d\99-platformio-udev.rules to \etc\udev\rules.d\
     
     and reset the system.
 
