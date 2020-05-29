@@ -15,13 +15,8 @@ PlatformIO IDE is a plugin for VSCode:
 - Install PlatformIO IDE.
 
 ## Download the newest marlin code
-Open the official Marlin firmware page here:
-https://github.com/MarlinFirmware/Marlin
-
-Find and click [Clone or download] button, than click [Download ZIP] button. 
-
-Or download directly from:
-https://github.com/MarlinFirmware/Marlin/archive/2.0.x.zip
+Download the official Marlin firmware from directly here:
+https://github.com/MarlinFirmware/Marlin/archive/bugfix-2.0.x.zip
 
 Than make a new folder called My_marlin, and unzip the zip file to **My_marlin** folder.
 
