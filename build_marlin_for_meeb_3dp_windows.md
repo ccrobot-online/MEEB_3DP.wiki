@@ -36,4 +36,8 @@ Connect your meeb_3dp board with USB cable. Make sure the maple driver is setupe
 
 Open vscode ide, than open the My_marlin folder from the ide by click [open folder] button, click the platformio icon from the left, select the **env:STM32F103RC_cc_meeb_3dp** from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. that's all.
 
+## More read
+
+https://marlinfw.org/docs/basics/install_platformio_vscode.html
+
 
