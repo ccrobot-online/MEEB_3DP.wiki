@@ -21,7 +21,7 @@ Use ubutnut 16.04 system as a example
     
 ## Setup the udev
 
-    copy the .\My_marlin\buildroot\etc\udev\rules.d\99-platformio-udev.rules to \etc\udev\rules.d\
+    copy the ./My_marlin/buildroot/etc/udev/rules.d/99-platformio-udev.rules to /etc/udev/rules.d/
     
     and reset the system.
 
