@@ -34,7 +34,7 @@ Configuration.h and Configuration_adv.h can be modified.
 ## Compile and upload
 Connect your meeb_3dp board with USB cable. Make sure the maple driver is setuped and worked too. 
 
-Open vscode ide, than open the My_marlin folder from the ide by click [open folder] button, click the platformio icon from the left, select the **env:STM32F103RC_cc_meeb_3dp** from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. that's all.
+Open vscode ide, than open the My_marlin folder from the ide by click [open folder] button, click the platformio icon from the left, select the **env:STM32F103RC_cc_meeb_3dp** from the list, and click the Build icon. Wait for the build process to complete, and than click the upload icon to download the new generated bin file to the board. Also, You can find the firmware file in .pio/build/STM32F103RC_cc_meeb_3dp/firmware.bin
 
 ## More read
 
