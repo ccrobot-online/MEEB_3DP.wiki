@@ -3,6 +3,7 @@ Use ubutnut 16.04 system as a example
 ## Setup python3
 
     sudo apt install python3
+    sudo apt install python-pip
     
 ## Install the depend
 
@@ -10,7 +11,7 @@ Use ubutnut 16.04 system as a example
     
 ## Clone the Marlin
 
-    git clone git clone --recursive https://github.com/MarlinFirmware/Marlin.git -b bugfix-2.0.x My_marlin
+    git clone --recursive https://github.com/MarlinFirmware/Marlin.git -b bugfix-2.0.x My_marlin
     
 ## Install the Platformio
 
