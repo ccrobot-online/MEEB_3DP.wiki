@@ -1,8 +1,8 @@
 # A simple instructions
 Use ubutnut 16.04 system as a example
-## Setup python3
+## Setup python
 
-    sudo apt install python3
+    sudo apt install python
     sudo apt install python-pip
     
 ## Install the depend
@@ -15,6 +15,7 @@ Use ubutnut 16.04 system as a example
     
 ## Install the Platformio
 
+    pip install --upgrade pip
     pip install -U https://github.com/platformio/platformio-core/archive/master.zip
     platformio update
     
