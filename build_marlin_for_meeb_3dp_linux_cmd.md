@@ -12,7 +12,6 @@ Use ubutnut 16.04 system as a example
 ## Clone the Marlin
 
     git clone --recursive https://github.com/MarlinFirmware/Marlin.git -b bugfix-2.0.x my_marlin
-    git pull origin pull/18138/head:meeb_3dp_board_pin_define
     
 ## Install the Platformio
 
